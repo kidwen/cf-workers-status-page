@@ -67,13 +67,6 @@ monitors:
     method: GET
     expectStatus: 200
 
-  - id: libre-chat
-    name: libre.kidwen.top
-    description: 'Chat with libre.'
-    url: 'https://libre.kidwen.top/'
-    method: GET
-    expectStatus: 200
-
   - id: image-share
     name: image.kidwen.top
     description: 'Share your img.'
